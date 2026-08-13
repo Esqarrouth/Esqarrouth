@@ -17,6 +17,4 @@ Here are some ideas to get you started:
 
 ## GitHub Activity
 
-![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=Esqarrouth&hide_border=true)
-
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=Esqarrouth&hide_border=false)
